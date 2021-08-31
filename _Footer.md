@@ -1,7 +1,7 @@
 # Unity幼稚園から
-Unity幼稚園は小学生以下のお子様を対象にUnityやC#の用語を解説したり、知育アプリを開発したい方を対象としたゲーム開発方法を一緒に学んでいくことを目的としたチャンネルです。
-・https://www.youtube.com/channel/UCVzrBUq93iPUzHX2kqG-xuA/featured
-・オンラインサロン：https://ci-en.net/creator/10769
+Unity幼稚園は小学生以下のお子様を対象にUnityやC#の用語を解説したり、知育アプリを開発したい方を対象としたゲーム開発方法を一緒に学んでいくことを目的としたチャンネルです。  
+・https://www.youtube.com/channel/UCVzrBUq93iPUzHX2kqG-xuA/featured  
+・オンラインサロン：https://ci-en.net/creator/10769  
 
 # スタジオしまづから
 スタジオしまづは **「未経験でもゲームをリリース」** をコンセプトに集まるオンラインサロンです。
